@@ -1,0 +1,187 @@
+/* Container */
+
+.add-product {
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #ffffff;
+
+    max-width: 600px;
+
+    margin: 50px auto;
+
+    padding: 30px 40px;
+
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+    animation: fadeIn 0.4s ease-in-out;
+
+}
+
+
+
+/* Heading */
+
+.add-product h2 {
+
+    text-align: center;
+
+    font-size: 1.8rem;
+
+    font-weight: 700;
+
+    margin-bottom: 25px;
+
+    color: #0e1a2b;
+
+}
+
+
+
+/* Labels */
+
+.add-product label {
+
+    display: block;
+
+    font-weight: 600;
+
+    margin-bottom: 6px;
+
+    margin-top: 15px;
+
+    color: #333;
+
+}
+
+
+
+/* Inputs & Select */
+
+.add-product input,
+
+.add-product select {
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    font-size: 1rem;
+
+    border: 1.5px solid #ccc;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    transition: all 0.25s ease;
+
+    background: #f9f9f9;
+
+}
+
+
+
+.add-product input:focus,
+
+.add-product select:focus {
+
+    border-color: #5aa0f0;
+
+    background: #fff;
+
+    box-shadow: 0 0 6px rgba(90, 160, 240, 0.4);
+
+}
+
+
+
+/* Button */
+
+.add-product button {
+
+    margin-top: 25px;
+
+    width: 100%;
+
+    padding: 14px 20px;
+
+    font-size: 1.05rem;
+
+    font-weight: 600;
+
+    color: white;
+
+    background: linear-gradient(135deg, #0b6fb6, #b026ff);
+
+    border: none;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+}
+
+
+
+.add-product button:hover {
+
+    transform: translateY(-2px);
+
+    background: linear-gradient(135deg, #5aa0f0, #4a90e2);
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+
+}
+
+
+
+/* Error messages */
+
+.add-product .error {
+
+    color: #d93025;
+
+    font-size: 0.9rem;
+
+    margin-top: 4px;
+
+    background: rgba(217, 48, 37, 0.08);
+
+    padding: 6px 8px;
+
+    border-radius: 6px;
+
+}
+
+
+
+/* Fade-in animation */
+
+@keyframes fadeIn {
+
+    0% {
+
+        opacity: 0;
+
+        transform: translateY(15px);
+
+    }
+
+
+
+    100% {
+
+        opacity: 1;
+
+        transform: translateY()
+    }
+
+}
+

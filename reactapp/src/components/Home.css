@@ -1,0 +1,90 @@
+/* Main container */
+.home {
+
+font-family: 'Poppins',
+sans-serif;
+color: #222;
+background: url("https://png.pngtree.com/thumb_back/fh260/background/20201009/pngtree-abstract-mockup-scene-podium-for-product-presentation-3d-render-3d-illustration-image_402459.jpg") no-repeat center center fixed;
+background-size: cover;
+min-height: 100vh;
+padding: 50px 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+animation: fadeInUp 0.6s ease forwards;
+}
+
+/* Title styling */
+.home h1 {
+    font-size: 2.8rem;
+    color: #0e1a2b;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Subtitle / paragraph */
+.home p {
+    font-size: 1.2rem;
+    color: #333;
+    max-width: 720px;
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 15px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(5px);
+}
+
+/* Banner image */
+.home img {
+    border-radius: 18px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+    max-width: 360px;
+    width: 75%;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.home img:hover {
+    transform: scale(1.06) rotate(0.5deg);
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.22);
+}
+
+/* Add product button */
+.home a {
+    display: inline-block;
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #0b6fb6, #b026ff);
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    border-radius: 12px;
+    box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.18);
+    letter-spacing: 0.4px;
+    transition: all 0.3s ease;
+}
+
+.home a:hover {
+    background: linear-gradient(135deg, #5aa0f0, #4a90e2);
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Page load animation */
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
